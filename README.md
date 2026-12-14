@@ -1,6 +1,6 @@
-# SJITC Mini-Blockchain Lab
+# Mini-Blockchain Lab
 
-A small educational blockchain implemented in JavaScript for the SJITC blockchain technology lab. It demonstrates SHA-256 block hashes, transaction Merkle roots, proof-of-work mining, linked blocks, chain validation, and how changing block data affects later blocks.
+A small educational blockchain implemented in JavaScript for the blockchain technology lab. It demonstrates SHA-256 block hashes, transaction Merkle roots, proof-of-work mining, linked blocks, chain validation, and how changing block data affects later blocks.
 
 ## Requirements
 
@@ -38,6 +38,3 @@ Mining times depend on the computer and can vary between runs. Save the output f
 2. **Why is proof of work expensive?** Finding a hash with the required leading zeroes involves repeatedly changing the nonce and hashing again. The expected number of attempts grows by about 16 times for each additional hexadecimal zero, so higher difficulty takes increasingly more computation.
 3. **What would an attacker need to rewrite the chain?** The attacker would need to alter the target block, recompute its proof of work and that of every following block, and do so quickly enough to catch up with and overtake the honest chain. In a real network, this generally requires substantial mining power.
 
-## Lab submission reminder
-
-The assignment also requires a PDF report containing program outputs, a table of measured mining times for difficulty 3–5, and answers to the lab questions. This README and the source code do not replace uploading that PDF or submitting this repository URL in the course page.
